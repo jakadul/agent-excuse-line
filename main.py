@@ -8,7 +8,7 @@ SystemExit so the grader never sees a partial file.
 from os import environ, makedirs
 from os.path import join as joinpath
 
-EXCUSE_LINE = "The deadline hit my context window before I hit the deadline; resend after I compress yesterday."
+EXCUSE_LINE = "I delivered on time in the branch; main is what humans experience."
 CEILING = 200
 
 
